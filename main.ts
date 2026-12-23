@@ -1,6 +1,9 @@
 // Cloud Cottage Grand Prix — a top-down 2D kart racer (Node 22, standard library only).
 // Pick one of three siblings and race the other two AI karts over 3 laps of the Cloud
-// Cottage Circuit, drifting for nitro and firing signature items. The game is this
+// Cottage Circuit, drifting for nitro and firing signature items. The page carries
+// lap timing with a live standings panel, countdown lights, drift/boost particles,
+// a pause menu with auto-pause on focus loss, M-key mute, a full results table with
+// per-lap times and gaps, and a locally stored personal best. The game is this
 // directory's game/ folder, a single static page a desktop browser loads offline. This
 // program copies game/ and screenshots/ from beside this file to /output and writes
 // /output/dossier.json with the vendored make.fun library.
