@@ -344,8 +344,8 @@ document.getElementById('muteBtn').onclick=e=>{muted=!muted;e.target.textContent
 document.getElementById('resetBtn').onclick=()=>resetToTrack(player);
 document.getElementById('restartBtn').onclick=()=>{if(player)startRace(player.ci);else showMenu();};
 document.getElementById('langBtn').onclick=e=>{lang=lang==='zh'?'en':'zh';e.target.textContent=lang==='zh'?'EN':'中文';
- document.getElementById('restartBtn').textContent=T[lang].restart;document.getElementById('resetBtn').textContent=T[lang].reset;updateHud();if(state==='menu')showMenu();};
-resize();showMenu();requestAnimationFrame(loop);
+ document.getElementById('lap').textContent=T[lang].lap+' 1/3';document.getElementById('item').textContent=T[lang].item+(lang==='en'?': ':'：')+T[lang].none;document.getElementById('nitroLabel').textContent=T[lang].nitro;document.getElementById('restartBtn').textContent=T[lang].restart;document.getElementById('resetBtn').textContent=T[lang].reset;updateHud();if(state==='menu')showMenu();};
+document.getElementById('restartBtn').textContent=T[lang].restart;document.getElementById('resetBtn').textContent=T[lang].reset;document.getElementById('langBtn').textContent=lang==='zh'?'EN':'中文';resize();showMenu();requestAnimationFrame(loop);
 </script>
 </body>
 </html>
